@@ -1,0 +1,165 @@
+== 1. KELENGKAPAN
+node running 12-28 15:46:44.193 | stopping 12-29 15:46:41.790 | lama 23:59:58
+exit: 0
+heartbeat 1439 | jeda terpanjang 60.0s | data terakhir 10013774 | naik terus: True
+warn/error di log node: 8
+    12-29 00:52:22.042 warn Bytex.Adapters.Kraken.KrakenDataClient[0] WebSocket wss://ws.kraken.com/v2 disconnected: The remote party closed the WebSocket connection without completing the close handshake.
+    12-29 00:52:22.048 warn Bytex.Core.Engines.MarketDataService[0] Data client KRAKEN disconnected: The remote party closed the WebSocket connection without completing the close handshake.
+    12-29 01:01:49.484 warn Bytex.Adapters.Kraken.KrakenDataClient[0] WebSocket wss://ws.kraken.com/v2 disconnected: The remote party closed the WebSocket connection without completing the close handshake.
+    12-29 01:01:49.484 warn Bytex.Core.Engines.MarketDataService[0] Data client KRAKEN disconnected: The remote party closed the WebSocket connection without completing the close handshake.
+    12-29 04:00:22.254 warn Bytex.Adapters.Kraken.KrakenDataClient[0] WebSocket wss://ws.kraken.com/v2 disconnected: The remote party closed the WebSocket connection without completing the close handshake.
+    12-29 04:00:22.255 warn Bytex.Core.Engines.MarketDataService[0] Data client KRAKEN disconnected: The remote party closed the WebSocket connection without completing the close handshake.
+    12-29 15:46:43.874 warn Bytex.Core.Engines.OrderCoordinator[0] Execution client KRAKEN-SANDBOX disconnected: disconnect requested
+    12-29 15:46:43.935 warn Bytex.Core.Engines.MarketDataService[0] Data client KRAKEN disconnected: disconnect requested
+    koneksi: 12-29 00:52:22.042 Bytex.Adapters.Kraken.KrakenDataClient[0] WebSocket wss://ws.kraken.com/v2 disconnected: The remote party closed the WebSocket connection without completing the
+    koneksi: 12-29 00:52:22.048 Bytex.Core.Engines.MarketDataService[0] Data client KRAKEN disconnected: The remote party closed the WebSocket connection without completing the close handshake
+    koneksi: 12-29 00:52:22.058 Bytex.Adapters.Kraken.KrakenDataClient[0] Reconnecting to wss://ws.kraken.com/v2 in 00:00:01.2150000 (attempt 1)
+    koneksi: 12-29 01:01:49.484 Bytex.Adapters.Kraken.KrakenDataClient[0] WebSocket wss://ws.kraken.com/v2 disconnected: The remote party closed the WebSocket connection without completing the
+    koneksi: 12-29 01:01:49.484 Bytex.Adapters.Kraken.KrakenDataClient[0] Reconnecting to wss://ws.kraken.com/v2 in 00:00:01.0700000 (attempt 1)
+    koneksi: 12-29 01:01:49.484 Bytex.Core.Engines.MarketDataService[0] Data client KRAKEN disconnected: The remote party closed the WebSocket connection without completing the close handshake
+    koneksi: 12-29 04:00:22.254 Bytex.Adapters.Kraken.KrakenDataClient[0] WebSocket wss://ws.kraken.com/v2 disconnected: The remote party closed the WebSocket connection without completing the
+    koneksi: 12-29 04:00:22.255 Bytex.Core.Engines.MarketDataService[0] Data client KRAKEN disconnected: The remote party closed the WebSocket connection without completing the close handshake
+    koneksi: 12-29 04:00:22.256 Bytex.Adapters.Kraken.KrakenDataClient[0] Reconnecting to wss://ws.kraken.com/v2 in 00:00:01.0550000 (attempt 1)
+    koneksi: 12-29 15:46:43.874 Bytex.Core.Engines.OrderCoordinator[0] Execution client KRAKEN-SANDBOX disconnected: disconnect requested
+    koneksi: 12-29 15:46:43.935 Bytex.Core.Engines.MarketDataService[0] Data client KRAKEN disconnected: disconnect requested
+perekam: {'start': 1, 'connected': 4, 'disconnected': 3, 'gap': 1, 'stop': 1} | putus: [('2026-12-28T19:34:48.640+00:00', Decimal('2.64')), ('2026-12-28T20:54:33.659+00:00', Decimal('2.61')), ('2026-12-29T00:45:31.737+00:00', Decimal('2.65'))]
+event control: {'AccountState': 295, 'OrderSubmitted': 111, 'OrderAccepted': 111, 'OrderFilled': 239, 'PositionOpened': 55, 'PositionClosed': 55, 'PositionChanged': 129, 'OrderCanceled': 1} | koneksi control terputus: 0
+selisih jam NTP (ms): ['2.16', '1.43', '1.49', '2.35', '0.78', '1.22', '0.66', '1.61', '1.48', '1.4', '2.34', '2.09', '2.79', '1.51', '1.56', '1.0', '2.07', '1.93', '0.94', '1.64', '1.68', '1.55', '1.19', '1.25', '1.91']
+rekaman: trade 122101 | trade_id terlewat: 0 | pesan book 4951779 | checksum Kraken cocok 4951779 tidak 0
+
+== 2. HARGA FILL DAN UMUR ORDER BOOK
+1-1 12-28 16:11:00.146 BUY 0.01000000 @ 48538.70 1 level | COCOK umur 0 ms, digantikan 0 ms 
+1-2 12-28 16:12:00.037 SELL 0.01000000 @ 48443.70 1 level | COCOK umur 32 ms, digantikan 0 ms 
+1-3 12-28 16:34:00.002 BUY 0.01000000 @ 48371.52 7 level | COCOK umur 129 ms, digantikan 0 ms 
+1-4 12-28 17:31:00.029 SELL 0.01000000 @ 48582.40 1 level | COCOK umur 25 ms, digantikan 0 ms 
+1-5 12-28 17:32:00.004 BUY 0.01000000 @ 48607.60 1 level | COCOK umur 468 ms, digantikan 0 ms 
+1-6 12-28 17:33:00.004 SELL 0.01000000 @ 48559.85 4 level | COCOK umur 159 ms, digantikan 158 ms 
+1-7 12-28 17:46:00.003 BUY 0.01000000 @ 48588.47 2 level | COCOK umur 2 ms, digantikan 0 ms 
+1-8 12-28 17:49:00.000 SELL 0.01000000 @ 48535.20 5 level | COCOK umur 220 ms, digantikan 0 ms 
+1-9 12-28 17:55:00.005 BUY 0.01000000 @ 48584.20 1 level | COCOK umur 1 ms, digantikan 0 ms 
+10 12-28 18:04:00.000 SELL 0.01000000 @ 48534.40 1 level | COCOK umur 413 ms, digantikan 0 ms 
+11 12-28 18:18:00.000 BUY 0.01000000 @ 48563.10 1 level | COCOK umur 51 ms, digantikan 0 ms 
+12 12-28 18:23:00.001 SELL 0.01000000 @ 48506.56 7 level | COCOK umur 328 ms, digantikan 0 ms 
+13 12-28 18:24:00.006 BUY 0.01000000 @ 48562.70 1 level | COCOK umur 6 ms, digantikan 0 ms 
+14 12-28 18:36:00.004 SELL 0.01000000 @ 48495.47 2 level | COCOK umur 90 ms, digantikan 84 ms 
+15 12-28 19:02:00.013 BUY 0.01000000 @ 48470.80 1 level | COCOK umur 21 ms, digantikan 0 ms 
+16 12-28 19:06:00.007 SELL 0.01000000 @ 48417.20 1 level | COCOK umur 126 ms, digantikan 0 ms 
+17 12-28 19:07:00.001 BUY 0.01000000 @ 48450.20 1 level | COCOK umur 47 ms, digantikan 0 ms 
+18 12-28 19:08:59.999 SELL 0.01000000 @ 48394.70 1 level | COCOK umur 74 ms, digantikan 0 ms 
+19 12-28 19:16:00.001 BUY 0.01000000 @ 48441.50 1 level | COCOK umur 143 ms, digantikan 142 ms 
+20 12-28 19:47:00.024 SELL 0.01000000 @ 48460.00 1 level | COCOK umur 230 ms, digantikan 0 ms 
+21 12-28 19:52:00.007 BUY 0.01000000 @ 48509.20 1 level | COCOK umur 21 ms, digantikan 0 ms 
+22 12-28 20:20:00.019 SELL 0.01000000 @ 48618.00 1 level | COCOK umur 25 ms, digantikan 0 ms 
+23 12-28 20:21:00.000 BUY 0.01000000 @ 48642.30 1 level | COCOK umur 43 ms, digantikan 0 ms 
+24 12-28 20:31:00.019 SELL 0.01000000 @ 48592.30 1 level | COCOK umur 529 ms, digantikan 502 ms 
+25 12-28 20:48:00.003 BUY 0.01000000 @ 48603.00 1 level | COCOK umur 95 ms, digantikan 0 ms 
+26 12-28 20:51:00.002 SELL 0.01000000 @ 48574.20 1 level | COCOK umur 98 ms, digantikan 0 ms 
+27 12-28 20:59:00.002 BUY 0.01000000 @ 48582.10 1 level | COCOK umur 75 ms, digantikan 0 ms 
+28 12-28 21:14:00.003 SELL 0.01000000 @ 48599.90 1 level | COCOK umur 1032 ms, digantikan 0 ms 
+29 12-28 21:16:00.007 BUY 0.01000000 @ 48755.40 1 level | COCOK umur 1855 ms, digantikan 1854 ms BOOK USANG 
+30 12-28 21:32:00.007 SELL 0.01000000 @ 48725.80 1 level | COCOK umur 72 ms, digantikan 0 ms 
+31 12-28 22:06:00.016 BUY 0.01000000 @ 48640.80 1 level | COCOK umur 1 ms, digantikan 0 ms 
+32 12-28 22:16:00.009 SELL 0.01000000 @ 48596.50 1 level | COCOK umur 3 ms, digantikan 0 ms 
+33 12-28 22:40:00.001 BUY 0.01000000 @ 48603.50 1 level | COCOK umur 0 ms, digantikan 0 ms 
+34 12-28 22:57:00.002 SELL 0.01000000 @ 48598.20 1 level | COCOK umur 31 ms, digantikan 0 ms 
+35 12-28 22:59:00.000 BUY 0.01000000 @ 48714.00 1 level | COCOK umur 85 ms, digantikan 0 ms 
+36 12-28 23:00:59.998 SELL 0.01000000 @ 48535.00 1 level | COCOK umur 187 ms, digantikan 0 ms 
+37 12-28 23:08:59.999 BUY 0.01000000 @ 48648.80 1 level | COCOK umur 82 ms, digantikan 0 ms 
+38 12-28 23:56:00.016 SELL 0.01000000 @ 48937.10 1 level | COCOK umur 37 ms, digantikan 0 ms 
+39 12-29 00:02:00.005 BUY 0.01000000 @ 49046.57 2 level | COCOK umur 104 ms, digantikan 97 ms 
+40 12-29 00:08:00.004 SELL 0.01000000 @ 48931.97 8 level | COCOK umur 25 ms, digantikan 24 ms 
+41 12-29 00:24:00.002 BUY 0.01000000 @ 48952.79 2 level | COCOK umur 231 ms, digantikan 0 ms 
+42 12-29 00:25:59.999 SELL 0.01000000 @ 48916.80 1 level | COCOK umur 24 ms, digantikan 0 ms 
+43 12-29 00:28:00.002 BUY 0.01000000 @ 48948.70 1 level | COCOK umur 153 ms, digantikan 0 ms 
+44 12-29 00:30:59.998 SELL 0.00245954 @ 48911.15 10 level | COCOK umur 188 ms, digantikan 0 ms | TERISI SEBAGIAN 0.00245954 dari 0.01000000, sisa dibatalkan, 10 level book habis
+45 12-29 00:43:00.003 SELL 0.00754046 @ 48943.98 3 level | COCOK umur 157 ms, digantikan 156 ms 
+46 12-29 01:09:00.001 BUY 0.01000000 @ 48920.60 1 level | COCOK umur 82 ms, digantikan 0 ms 
+47 12-29 01:10:00.008 SELL 0.01000000 @ 48854.04 6 level | COCOK umur 57 ms, digantikan 0 ms 
+48 12-29 01:11:59.999 BUY 0.01000000 @ 49134.90 1 level | COCOK umur 84 ms, digantikan 84 ms 
+49 12-29 01:23:00.004 SELL 0.01000000 @ 49021.70 5 level | COCOK umur 266 ms, digantikan 0 ms 
+50 12-29 01:41:00.002 BUY 0.01000000 @ 49004.90 1 level | COCOK umur 14 ms, digantikan 0 ms 
+51 12-29 01:54:00.021 SELL 0.01000000 @ 48949.30 1 level | COCOK umur 77 ms, digantikan 0 ms 
+52 12-29 02:23:00.006 BUY 0.01000000 @ 48754.90 1 level | COCOK umur 85 ms, digantikan 0 ms 
+53 12-29 02:46:00.000 SELL 0.01000000 @ 48890.80 1 level | COCOK umur 8 ms, digantikan 0 ms 
+54 12-29 03:01:59.999 BUY 0.01000000 @ 48932.10 1 level | COCOK umur 16 ms, digantikan 0 ms 
+55 12-29 03:07:00.004 SELL 0.01000000 @ 48837.00 1 level | COCOK umur 6 ms, digantikan 0 ms 
+56 12-29 03:16:00.000 BUY 0.01000000 @ 48902.32 3 level | COCOK umur 22 ms, digantikan 0 ms 
+57 12-29 03:28:00.008 SELL 0.01000000 @ 48884.32 3 level | COCOK umur 36 ms, digantikan 0 ms 
+58 12-29 03:29:00.004 BUY 0.01000000 @ 48924.31 7 level | COCOK umur 29 ms, digantikan 0 ms 
+59 12-29 04:01:00.013 SELL 0.01000000 @ 49056.21 5 level | COCOK umur 102 ms, digantikan 92 ms 
+60 12-29 04:04:00.011 BUY 0.01000000 @ 49147.40 1 level | COCOK umur 60 ms, digantikan 0 ms 
+61 12-29 04:22:00.002 SELL 0.01000000 @ 49134.90 1 level | COCOK umur 50 ms, digantikan 0 ms 
+62 12-29 04:31:00.015 BUY 0.01000000 @ 49173.79 2 level | COCOK umur 22 ms, digantikan 0 ms 
+63 12-29 04:35:00.007 SELL 0.01000000 @ 49138.80 1 level | COCOK umur 4 ms, digantikan 0 ms 
+64 12-29 04:41:59.999 BUY 0.01000000 @ 49201.90 1 level | COCOK umur 111 ms, digantikan 0 ms 
+65 12-29 04:59:59.999 SELL 0.01000000 @ 49138.70 1 level | COCOK umur 126 ms, digantikan 0 ms 
+66 12-29 05:11:00.006 BUY 0.01000000 @ 49169.80 1 level | COCOK umur 68 ms, digantikan 0 ms 
+67 12-29 05:19:00.003 SELL 0.01000000 @ 49078.90 7 level | COCOK umur 87 ms, digantikan 0 ms 
+68 12-29 05:31:00.000 BUY 0.01000000 @ 49181.90 1 level | COCOK umur 10 ms, digantikan 0 ms 
+69 12-29 05:44:00.000 SELL 0.01000000 @ 49120.00 1 level | COCOK umur 167 ms, digantikan 0 ms 
+70 12-29 06:22:00.006 BUY 0.01000000 @ 48980.73 3 level | COCOK umur 103 ms, digantikan 85 ms 
+71 12-29 06:26:00.003 SELL 0.01000000 @ 48943.98 5 level | COCOK umur 774 ms, digantikan 0 ms 
+72 12-29 06:33:00.001 BUY 0.01000000 @ 48977.30 1 level | COCOK umur 137 ms, digantikan 0 ms 
+73 12-29 06:36:00.005 SELL 0.01000000 @ 48947.36 3 level | COCOK umur 187 ms, digantikan 0 ms 
+74 12-29 06:37:00.000 BUY 0.01000000 @ 48960.80 1 level | COCOK umur 79 ms, digantikan 0 ms 
+75 12-29 06:40:00.002 SELL 0.01000000 @ 48939.50 1 level | COCOK umur 200 ms, digantikan 0 ms 
+76 12-29 07:26:00.006 BUY 0.01000000 @ 48870.84 2 level | COCOK umur 231 ms, digantikan 0 ms 
+77 12-29 07:29:00.006 SELL 0.01000000 @ 48812.40 1 level | COCOK umur 470 ms, digantikan 0 ms 
+78 12-29 08:14:00.000 BUY 0.01000000 @ 48529.80 1 level | COCOK umur 5 ms, digantikan 0 ms 
+79 12-29 08:53:00.003 SELL 0.01000000 @ 48666.72 6 level | COCOK umur 204 ms, digantikan 0 ms 
+80 12-29 09:03:00.000 BUY 0.01000000 @ 48663.40 1 level | COCOK umur 275 ms, digantikan 0 ms 
+81 12-29 09:18:59.999 SELL 0.01000000 @ 48695.93 4 level | COCOK umur 126 ms, digantikan 0 ms 
+82 12-29 09:19:59.999 BUY 0.01000000 @ 48727.70 1 level | COCOK umur 96 ms, digantikan 0 ms 
+83 12-29 09:21:00.001 SELL 0.01000000 @ 48684.90 1 level | COCOK umur 114 ms, digantikan 0 ms 
+84 12-29 09:26:59.999 BUY 0.01000000 @ 48737.30 1 level | COCOK umur 59 ms, digantikan 0 ms 
+85 12-29 09:36:00.004 SELL 0.01000000 @ 48687.74 3 level | COCOK umur 422 ms, digantikan 22 ms 
+86 12-29 09:56:59.999 BUY 0.01000000 @ 48649.30 1 level | COCOK umur 68 ms, digantikan 0 ms 
+87 12-29 09:58:59.999 SELL 0.01000000 @ 48611.09 6 level | COCOK umur 26 ms, digantikan 0 ms 
+88 12-29 10:06:59.999 BUY 0.01000000 @ 48640.70 1 level | COCOK umur 833 ms, digantikan 0 ms 
+89 12-29 10:10:00.006 SELL 0.01000000 @ 48586.61 3 level | COCOK umur 28 ms, digantikan 0 ms 
+90 12-29 11:26:00.004 BUY 0.01000000 @ 48246.20 1 level | COCOK umur 103 ms, digantikan 0 ms 
+91 12-29 11:51:00.007 SELL 0.01000000 @ 48260.60 1 level | COCOK umur 0 ms, digantikan 0 ms 
+92 12-29 12:11:00.001 BUY 0.01000000 @ 48333.47 5 level | COCOK umur 386 ms, digantikan 382 ms 
+93 12-29 12:39:00.000 SELL 0.01000000 @ 48327.80 1 level | COCOK umur 73 ms, digantikan 0 ms 
+94 12-29 12:49:00.003 BUY 0.01000000 @ 48341.00 1 level | COCOK umur 35 ms, digantikan 0 ms 
+95 12-29 13:00:00.004 SELL 0.01000000 @ 48319.80 1 level | COCOK umur 147 ms, digantikan 0 ms 
+96 12-29 13:08:00.005 BUY 0.01000000 @ 48322.70 1 level | COCOK umur 0 ms, digantikan 0 ms 
+97 12-29 13:12:00.000 SELL 0.01000000 @ 48267.36 8 level | COCOK umur 100 ms, digantikan 0 ms 
+98 12-29 13:36:00.005 BUY 0.01000000 @ 48222.80 1 level | COCOK umur 65 ms, digantikan 0 ms 
+99 12-29 13:40:00.003 SELL 0.01000000 @ 48151.00 1 level | COCOK umur 41 ms, digantikan 40 ms 
+100 12-29 13:50:00.003 BUY 0.01000000 @ 48216.50 1 level | COCOK umur 49 ms, digantikan 0 ms 
+101 12-29 14:01:00.002 SELL 0.01000000 @ 48178.00 1 level | COCOK umur 47 ms, digantikan 0 ms 
+102 12-29 14:08:00.005 BUY 0.01000000 @ 48235.30 1 level | COCOK umur 72 ms, digantikan 0 ms 
+103 12-29 14:18:00.003 SELL 0.01000000 @ 48208.38 6 level | COCOK umur 35 ms, digantikan 0 ms 
+104 12-29 14:24:59.998 BUY 0.01000000 @ 48254.10 1 level | COCOK umur 41 ms, digantikan 0 ms 
+105 12-29 14:37:59.999 SELL 0.01000000 @ 48190.86 5 level | COCOK umur 273 ms, digantikan 266 ms 
+106 12-29 14:52:00.006 BUY 0.01000000 @ 48361.60 1 level | COCOK umur 3 ms, digantikan 0 ms 
+107 12-29 15:03:00.002 SELL 0.01000000 @ 48303.43 7 level | COCOK umur 17 ms, digantikan 16 ms 
+108 12-29 15:19:00.007 BUY 0.01000000 @ 48277.80 1 level | COCOK umur 26 ms, digantikan 0 ms 
+109 12-29 15:21:00.002 SELL 0.01000000 @ 48191.00 1 level | COCOK umur 6 ms, digantikan 0 ms 
+110 12-29 15:31:00.002 BUY 0.01000000 @ 48161.92 4 level | COCOK umur 116 ms, digantikan 113 ms 
+111 12-29 15:46:00.002 SELL 0.01000000 @ 48074.13 3 level | COCOK umur 147 ms, digantikan 0 ms 
+order 111 | beli 55 | jual 56 | fill 239 | order cocok 111 | dengan book usang >1 detik 1
+round trip 55 | terisi sebagian 1 | sisa posisi 0E-8 | level per order {1: 76, 2: 6, 3: 8, 4: 3, 5: 6, 6: 4, 7: 5, 8: 2, 10: 1}
+book sudah digantikan saat fill (ms): median 0 | maks 1854   (semua fill dalam satu order memakai book yang sama)
+umur book sejak update terakhirnya (ms): median 75 | maks 1855
+baris OrderFilled di log node: 239 sama
+
+== 3. BIAYA (taker 0.0025)
+total 133.84 USD | fill dengan biaya tidak cocok: 0 | kalau nilai transaksi tidak dibulatkan dulu: 3 berbeda
+
+== 4. SALDO
+USD awal 100000 | hitung ulang 99852.74 | node 99852.74 | COCOK
+BTC awal 1 | hitung ulang 1.00000000 | node 1.00000000 | COCOK
+USD sebelum dibulatkan: 99852.743617808
+
+== 5. SINYAL EMA 5/13
+menurut waktu terima: candle 1439 (tanpa trade 0) | sinyal 111 | order 111 | cocok 111
+menurut waktu bursa: candle 1439 (tanpa trade 0) | sinyal 114 | order 111 | cocok 111
+    sinyal tanpa order 12-28 19:46:00.000 sell | EMA5-EMA13 = -0.167169513
+    sinyal tanpa order 12-29 07:25:00.000 buy | EMA5-EMA13 = 0.0012375728
+    sinyal tanpa order 12-29 09:35:00.000 sell | EMA5-EMA13 = -1.396254271
+order penutupan saat node berhenti (bukan sinyal EMA): 0
+
+== 6. CANDLE REKAMAN vs OHLC RESMI
+menit dibandingkan 1439 | identik OHLCV+jumlah trade 1439 | beda 0 | tidak ada data resmi 0
